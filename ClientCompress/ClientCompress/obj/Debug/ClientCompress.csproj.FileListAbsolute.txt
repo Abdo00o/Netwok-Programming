@@ -1,0 +1,20 @@
+C:\Users\cs\source\repos\ClientCompress\ClientCompress\bin\Debug\ClientCompress.exe.config
+C:\Users\cs\source\repos\ClientCompress\ClientCompress\bin\Debug\ClientCompress.exe
+C:\Users\cs\source\repos\ClientCompress\ClientCompress\bin\Debug\ClientCompress.pdb
+C:\Users\cs\source\repos\ClientCompress\ClientCompress\obj\Debug\ClientCompress.csproj.AssemblyReference.cache
+C:\Users\cs\source\repos\ClientCompress\ClientCompress\obj\Debug\ClientCompress.Form1.resources
+C:\Users\cs\source\repos\ClientCompress\ClientCompress\obj\Debug\ClientCompress.Properties.Resources.resources
+C:\Users\cs\source\repos\ClientCompress\ClientCompress\obj\Debug\ClientCompress.csproj.GenerateResource.cache
+C:\Users\cs\source\repos\ClientCompress\ClientCompress\obj\Debug\ClientCompress.csproj.CoreCompileInputs.cache
+C:\Users\cs\source\repos\ClientCompress\ClientCompress\obj\Debug\ClientCompress.exe
+C:\Users\cs\source\repos\ClientCompress\ClientCompress\obj\Debug\ClientCompress.pdb
+E:\Network Task\ClientCompress\ClientCompress\bin\Debug\ClientCompress.exe.config
+E:\Network Task\ClientCompress\ClientCompress\bin\Debug\ClientCompress.exe
+E:\Network Task\ClientCompress\ClientCompress\bin\Debug\ClientCompress.pdb
+E:\Network Task\ClientCompress\ClientCompress\obj\Debug\ClientCompress.csproj.AssemblyReference.cache
+E:\Network Task\ClientCompress\ClientCompress\obj\Debug\ClientCompress.Form1.resources
+E:\Network Task\ClientCompress\ClientCompress\obj\Debug\ClientCompress.Properties.Resources.resources
+E:\Network Task\ClientCompress\ClientCompress\obj\Debug\ClientCompress.csproj.GenerateResource.cache
+E:\Network Task\ClientCompress\ClientCompress\obj\Debug\ClientCompress.csproj.CoreCompileInputs.cache
+E:\Network Task\ClientCompress\ClientCompress\obj\Debug\ClientCompress.exe
+E:\Network Task\ClientCompress\ClientCompress\obj\Debug\ClientCompress.pdb
